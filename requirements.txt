@@ -1,0 +1,45 @@
+
+# ==========================================
+# LOCAL RAG APPLICATION
+# Python 3.13
+# ==========================================
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Local LLM
+langchain-ollama
+
+# Local Embeddings
+langchain-huggingface
+sentence-transformers
+
+# Vector Database
+chromadb
+langchain-chroma
+
+# Document Loaders
+pypdf
+docx2txt
+python-docx
+beautifulsoup4
+lxml
+markdown
+pandas
+openpyxl
+python-pptx
+
+# Retrieval Enhancement
+rank-bm25
+
+# Frontend
+streamlit
+
+# Environment
+python-dotenv
+
+# Utilities
+numpy
