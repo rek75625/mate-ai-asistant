@@ -1,0 +1,2 @@
+﻿# Course Attendance Policy (CS-401: Applied AI Systems)
+Students must maintain a minimum of 80% attendance across all scheduled lectures and lab sessions to remain eligible for the final examination. Missing more than 6 sessions without approved documentation results in an automatic grade reduction of one full letter grade. Arriving more than 15 minutes late counts as half an absence (0.5). Excused absences require official documentation submitted via the course portal within 48 hours of the missed class.

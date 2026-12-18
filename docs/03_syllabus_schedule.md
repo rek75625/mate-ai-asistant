@@ -1,0 +1,2 @@
+﻿# Semester Syllabus and Weekly Schedule
+Weeks 1-3 cover Python environment management with uv, tokenization, and text normalization. Weeks 4-6 cover text embedding models, cosine similarity, and vector indexing. Weeks 7-9 cover document chunking strategies, top-K retrieval, prompt grounding, and structured JSON citations. Weeks 10-12 cover hallucination detection, Recall@K, MRR, and tool-calling agents.

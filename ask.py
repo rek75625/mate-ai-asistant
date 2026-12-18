@@ -6,7 +6,10 @@ import numpy as np
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
-from pydantic import BaseModel, Field
+import time
+from google.genai.errors import ServerError
+from docs.citation_rag_res_schema import RAGResponse
+
 
 load_dotenv()
 
@@ -17,25 +20,11 @@ CHUNK_OVERLAP = 150
 TOP_K = 5
 
 EMBED_MODEL = "gemini-embedding-001"
-LLM_MODEL = "gemini-3.8-flash"
+LLM_MODEL = "gemini-3.5-flash-lite"
+
+
 
 client = genai.Client()
-
-
-# --- 1. Structured Output Schema ---
-class Citation(BaseModel):
-    source_file: str = Field(description="Exact filename of the cited document")
-    chunk_id: str = Field(description="Exact ID of the cited chunk (e.g., 'rules.txt_chunk_0')")
-
-
-class RAGResponse(BaseModel):
-    answer: str = Field(
-        description="Answer grounded ONLY in the retrieved chunks, or 'I don't know.' if unsupported."
-    )
-    citations: list[Citation] = Field(
-        default_factory=list,
-        description="List of source files and chunk IDs supporting the answer. Empty if refusing.",
-    )
 
 
 # --- 2. Load & Chunk Documents ---
