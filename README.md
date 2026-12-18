@@ -55,3 +55,11 @@ uv run ask.py "What are the main findings discussed in the documents?"
 
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/541cc92c-cbe3-4c9b-85ac-f94b1e707055" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2c7beabd-d2a0-4666-beb0-d0744c03b5de" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/16e5770a-4df7-41ff-bcad-405a29f3f193" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c18a1dfd-dc76-4c8c-bfec-d50f9ee59753" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/470720ed-86a7-49df-8a81-4530fc2136fc" />
+
+
+
+
