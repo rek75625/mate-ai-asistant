@@ -52,3 +52,6 @@ uv run ask.py "What are the main findings discussed in the documents?"
 * **Chunking Strategy:** Fixed-size character chunking (`CHUNK_SIZE = 800`) with a 150-character overlap (`CHUNK_OVERLAP = 150`) to preserve context across chunk boundaries without splitting mid-idea.
 * **Embedding & Vector Search:** Uses `gemini-embedding-001` (`RETRIEVAL_DOCUMENT` for indexing, `RETRIEVAL_QUERY` for queries) and computes exact cosine similarity with `numpy` to return the top `k = 5` chunks.
 * **Grounded Generation & Refusal:** Uses `gemini-2.5-flash` at `temperature = 0.0` with Pydantic structured outputs (`RAGResponse`). If the retrieved chunks do not support an answer, the model refuses with `"I don't know."` and returns an empty citation list.
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/541cc92c-cbe3-4c9b-85ac-f94b1e707055" />
